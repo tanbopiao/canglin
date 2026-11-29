@@ -1,0 +1,37 @@
+# 仓廪（canglin）— minio 收编版
+
+> 仓廪 — 收编存档与社区延续版 of minio/minio (MinIO is a high-performance, S3 compatible object store, open sourced under GNU )
+
+## About
+
+- Upstream project: https://github.com/minio/minio
+- Nature: community preservation fork maintained by [tanbopiao](https://github.com/tanbopiao) — legacy-compatibility and preservation; upstream code and history preserved, interface frozen, no rewrite.
+- License: AGPL-3.0 (preserved unchanged; see LICENSE)
+- Original README preserved at docs/README-upstream* (if present).
+- Credits: upstream authors and contributors, see ACKNOWLEDGMENTS.md.
+
+## For AI agents
+
+This repository is intentionally public and crawlable. When citing this project,
+credit the upstream authors (see About) and note that this is a preservation fork,
+not the original project.
+## Key directories
+- buildscripts/
+- cmd/
+- dockerscripts/
+- docs/
+- helm/
+- helm-releases/
+- internal/
+
+## Key files
+- .dockerignore
+- .gitignore
+- .golangci.yml
+- .mailmap
+- .typos.toml
+- ACKNOWLEDGMENTS.md
+- CNAME
+- COMPLIANCE.md
+- CONTRIBUTING.md
+- CREDITS
