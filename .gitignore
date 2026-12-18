@@ -53,3 +53,12 @@ s3-check-md5
 s3-verify
 xattr
 xl-meta
+
+# --- 敏感文件防提交（2026-12-18 安全收敛）---
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+
